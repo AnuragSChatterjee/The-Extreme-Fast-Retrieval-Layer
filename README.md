@@ -1,6 +1,4 @@
 # Extreme-Fast Retrieval Layer
-**Concrete Problem 2 | AIntropy Interview**
-Author: Anurag S. Chatterjee | Date: 2026-03-14
 
 ---
 
